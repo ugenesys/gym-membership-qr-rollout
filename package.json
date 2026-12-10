@@ -1,0 +1,9 @@
+{
+  "name": "gym-membership-qr-rollout",
+  "version": "1.0.0",
+  "description": "Sanitized case study + simulated demo: syncing a gym's online memberships to a QR access-control platform",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "demo": "node src/demo.js", "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
