@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **Problem** | A gym (call it "a Kingston gym") sold memberships online on Wix, but door access ran on a separate QR check-in platform. Members paid, then staff set up passes by hand. Existing members had no working QR pass. |
+| **Problem** | A popular gym that sells memberships on Wix ran door access on a separate QR check-in platform. Members paid, then staff set up passes by hand. Existing members had no working QR pass. |
 | **What I owned** | Requirements with the owner, the integration design, deciding the source of truth, the rollout plan (event-driven first, backfill second), vendor escalation, testing against the live site, and go-live. |
 | **What Claude helped build** | The Wix Velo backend code (sync module, purchase/renewal handler, QR lookup, backfill endpoint), written and revised with AI coding tools under my direction. |
 | **What shipped** | Purchase or renewal → find-or-create the member's access profile → issue a fresh QR pass that expires with the plan → add to gym and plan lists → member sees the QR in their Wix member area. Plus a batched backfill. **2026-06-29: 44 of 44 active members synced, 0 failures, every pass valid** (private run log). |
